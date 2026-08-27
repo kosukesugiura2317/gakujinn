@@ -3,145 +3,230 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#163729">
-  <meta name="description" content="徳島県神山町、標高約1000m。希少な山野草と静かな森を守り育てる四国山岳植物園 岳人の森。散策、宿泊、キャンプ、創作料理をお楽しみください。">
+  <meta name="theme-color" content="#e7f0f1">
+  <meta name="description" content="徳島県神山町、土須峠近く標高約1000mにある四国山岳植物園 岳人の森。植物園、オートキャンプ、宿泊棟、観月茶屋のご案内。">
   <title>四国山岳植物園 岳人の森｜徳島・神山</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Noto+Sans+JP:wght@400;500;600&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20260827-8">
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ移動</a>
   <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="岳人の森 ホーム">
-      <span class="brand-kicker">SHIKOKU ALPINE BOTANICAL GARDEN</span>
-      <span class="brand-name">岳人の森</span>
-    </a>
+    <a class="brand" href="#top" aria-label="岳人の森 ホーム"><img src="assets/gakujin-logo.svg" alt="岳人の森 GAKUJIN NO MORI"></a>
     <nav class="desktop-nav" aria-label="メインナビゲーション">
-      <a href="#about">森について</a><a href="#flowers">季節の花</a><a href="#stay">泊まる</a><a href="#food">食べる</a><a href="#access">アクセス</a>
+      <a href="#news">最新情報</a><a href="garden.html">植物園</a><a href="camp.html">オートキャンプ</a><a href="lodge.html">山荘</a><a href="irori.html">囲炉裏小屋</a><a href="food.html">観月茶屋</a>
     </nav>
-    <a class="header-call" href="tel:0886771147"><small>お問い合わせ・ご予約</small><strong>088-677-1147</strong></a>
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Language">
+        <span>Language</span>
+        <button class="is-active" type="button" data-lang="ja" aria-pressed="true">JA</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="header-call" href="tel:0886771147"><small>お問い合わせ・ご予約</small><strong>088-677-1147</strong></a>
+    </div>
     <button class="menu-button" type="button" aria-label="メニューを開く" aria-controls="mobile-menu" aria-expanded="false"><i></i><i></i></button>
   </header>
 
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-    <nav aria-label="スマートフォンメニュー">
-      <a href="#about"><span>01</span>森について</a><a href="#flowers"><span>02</span>季節の花</a><a href="#stay"><span>03</span>泊まる・キャンプ</a><a href="#food"><span>04</span>観月茶屋</a><a href="#access"><span>05</span>アクセス</a>
-    </nav>
-    <a class="menu-phone" href="tel:0886771147">TEL 088-677-1147</a>
+    <button class="menu-close" type="button" aria-label="メニューを閉じる"><i></i><i></i></button>
+    <div class="menu-shell">
+      <div class="menu-primary">
+        <p class="menu-label">SITE MAP</p>
+        <nav aria-label="サイトマップ">
+          <a href="#top" data-ja="トップ" data-en="Top"><span>01</span>トップ</a>
+          <a href="#news" data-ja="お知らせ" data-en="News"><span>02</span>お知らせ</a>
+          <a href="garden.html" data-ja="植物園" data-en="Botanical Garden"><span>03</span>植物園</a>
+          <a href="camp.html" data-ja="オートキャンプ" data-en="Auto Camping"><span>04</span>オートキャンプ</a>
+          <a href="lodge.html" data-ja="山荘シャクナゲ小屋" data-en="Shakunage Lodge"><span>05</span>山荘シャクナゲ小屋</a>
+          <a href="irori.html" data-ja="囲炉裏小屋" data-en="Irori Hut"><span>06</span>囲炉裏小屋</a>
+          <a href="food.html" data-ja="観月茶屋" data-en="Kangetsu Chaya"><span>07</span>観月茶屋</a>
+          <a href="group.html" data-ja="団体プラン" data-en="Group Plan"><span>08</span>団体プラン</a>
+        </nav>
+      </div>
+      <aside class="menu-secondary">
+        <div class="language-switch mobile-language" aria-label="Language">
+          <span>Language</span>
+          <button class="is-active" type="button" data-lang="ja" aria-pressed="true">JA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <div class="menu-utility">
+          <a href="#faq" data-ja="よくある質問" data-en="FAQ">よくある質問</a>
+          <a href="#contact" data-ja="お問い合わせ・アクセス" data-en="Contact &amp; Access">お問い合わせ・アクセス</a>
+        </div>
+        <div class="menu-social" aria-label="SNS">
+          <p>SOCIAL</p>
+          <a href="https://www.instagram.com/gakujin.no.mori" target="_blank" rel="noopener">Instagram <span>↗</span></a>
+          <a href="https://www.facebook.com/gakujin.no.mori/" target="_blank" rel="noopener">Facebook <span>↗</span></a>
+          <a href="https://x.com/gakujin_no_mori" target="_blank" rel="noopener">X <span>↗</span></a>
+        </div>
+        <a class="menu-phone" href="tel:0886771147"><small>CONTACT</small>TEL 088-677-1147</a>
+      </aside>
+    </div>
   </div>
 
   <main id="main">
-    <section class="hero" aria-label="岳人の森の紹介">
-      <div class="hero-slides" aria-hidden="true">
-        <img class="is-active" src="assets/hero-renge.jpg" alt=""><img src="assets/hero-azalea.jpg" alt=""><img src="assets/hero-yellow.jpg" alt="">
-      </div>
-      <div class="hero-shade"></div>
-      <div class="hero-copy">
-        <p class="eyebrow">KAMIYAMA, TOKUSHIMA / ELEV. 1,000M</p>
-        <h1>深山に、<br>花ひらく時間。</h1>
-        <p class="hero-lead">希少な山野草と、澄んだ空気。<br>半世紀をかけて育てた、四国の山の植物園。</p>
-        <a class="round-link light" href="#about">森を歩く<span>↘</span></a>
-      </div>
-      <div class="hero-facts">
-        <div><span>OPEN SEASON</span><strong>4.1 — 1.31</strong><small>降雪状況により変更あり</small></div>
-        <div><span>ADMISSION</span><strong>¥500</strong><small>小学生以下 無料</small></div>
-      </div>
-      <div class="hero-dots" aria-label="メイン画像">
-        <button class="is-active" type="button" aria-label="画像1を表示"></button><button type="button" aria-label="画像2を表示"></button><button type="button" aria-label="画像3を表示"></button>
-      </div>
-      <p class="scroll-mark">SCROLL <span></span></p>
-    </section>
-
-    <section class="intro section" id="about">
-      <div class="section-number">01</div>
-      <div class="intro-heading reveal">
-        <p class="eyebrow dark">ABOUT GAKUJIN NO MORI</p>
-        <h2>守ることから、<br>この森は始まった。</h2>
-      </div>
-      <div class="intro-copy reveal">
-        <p class="large-copy">緑深い神山町、そのさらに奥。土須峠近くの標高約1,000mに「岳人の森」はあります。</p>
-        <p>1972年、失われていく自生の木々と希少な高山植物を守るため、山田勲が23歳で造成を始めました。シャクナゲやヒメシャガをはじめ、四季を通じて色とりどりの草木が迎える森。のんびり、ゆっくり、山の時間と空気をお楽しみください。</p>
-        <blockquote>「自然が分けてくれる心地よさを、次代へ。」<cite>— 園主 山田 勲</cite></blockquote>
-      </div>
-    </section>
-
-    <section class="experience-grid" aria-label="岳人の森でできること">
-      <a class="experience-card card-walk reveal" href="#flowers"><span class="card-index">01</span><div><small>WALK & FLOWERS</small><h3>森を歩く</h3><p>希少な山野草に出会う散策</p></div><b>↗</b></a>
-      <a class="experience-card card-stay reveal" href="#stay"><span class="card-index">02</span><div><small>STAY</small><h3>森に泊まる</h3><p>山荘・囲炉裏小屋・キャンプ</p></div><b>↗</b></a>
-      <a class="experience-card card-food reveal" href="#food"><span class="card-index">03</span><div><small>LOCAL FOOD</small><h3>山を味わう</h3><p>土地の旬を仕立てる創作和食</p></div><b>↗</b></a>
-    </section>
-
-    <section class="flowers section" id="flowers">
-      <div class="section-number">02</div>
-      <div class="section-title reveal"><p class="eyebrow dark">SEASONAL FLOWERS</p><h2>季節の花</h2><p>春の雪解けから、秋の紅葉、冬の雪花まで。標高約1,000mの森では、季節がゆっくりと移ろいます。</p></div>
-      <div class="season-now reveal"><span>NOW IN BLOOM</span><strong>盛夏の森へ</strong><p>レンゲショウマ、ユウスゲ、キツネノカミソリ、ヒオウギなどが見頃を迎えます。</p></div>
-      <div class="flower-calendar reveal" aria-labelledby="flower-calendar-title">
-        <div class="calendar-head">
-          <div><p class="eyebrow dark">FLOWER CALENDAR</p><h3 id="flower-calendar-title">岳人の森 花ごよみ</h3></div>
-          <p>花の見頃はその年の気温・積雪・天候により前後します。開花状況はご来園前にお電話でご確認ください。</p>
+    <section class="home-intro" id="about" aria-label="岳人の森の紹介">
+      <h1 class="visually-hidden" data-ja="岳人の森" data-en="Gakujin no Mori">岳人の森</h1>
+      <div class="home-intro__stage">
+        <div class="hero-video" aria-hidden="true">
+          <video autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/gakujin-top-poster.jpg" tabindex="-1" disablepictureinpicture>
+            <source src="assets/gakujin-top.mp4" type="video/mp4">
+          </video>
         </div>
-        <p class="calendar-swipe">横にスワイプして12か月を見る <span>→</span></p>
-        <div class="calendar-grid">
-          <article class="winter"><span>01</span><div><h4>雪花の森</h4><p>樹氷・霧氷</p></div><small>真っ白な雪に覆われ、木々が美しい雪花を咲かせます。</small></article>
-          <article class="winter"><span>02</span><div><h4>早春の兆し</h4><p>マンサク</p></div><small>まだ冬の森で、春を告げる樹花が開き始めます。</small></article>
-          <article class="spring"><span>03</span><div><h4>雪解け</h4><p>セリバオウレン・スミレ・ミズバショウ・スハマソウ・ミスミソウ・フクジュソウ</p></div><small>足元から小さな春が始まります。</small></article>
-          <article class="spring"><span>04</span><div><h4>山に春</h4><p>ミズバショウ・コブシ・アセビ・ツツジ</p></div><small>白い花々が山の春を知らせます。</small></article>
-          <article class="spring feature-month"><span>05</span><div><h4>花の盛り</h4><p>シャクナゲ・シコクカッコソウ・ヒメシャガ・クリンソウ・オンツツジ</p></div><small>約1,500株のシャクナゲをはじめ、群生が次々と開花します。</small></article>
-          <article class="summer"><span>06</span><div><h4>緑深まる</h4><p>ナツツバキ・ベニバナヤマシャクヤク・ヤマシャクヤク・テンナンショウ・タツナミソウ・エゴノキ・ヤマボウシ</p></div><small>木漏れ日の中で初夏の花が咲き競います。</small></article>
-          <article class="summer is-current"><span>07</span><div><h4>深山の夏</h4><p>レンゲショウマ・ユウスゲ・キツネノカミソリ・ヒオウギ</p></div><small>徳島県で野生種絶滅が伝えられるレンゲショウマの群生も。</small></article>
-          <article class="summer"><span>08</span><div><h4>盛夏</h4><p>ホタルブクロ・ヒオウギ・キレンゲショウマ・ツリフネソウ・ハガクレツリフネソウ</p></div><small>見逃せない山岳の花々が咲き乱れます。</small></article>
-          <article class="autumn"><span>09</span><div><h4>秋の気配</h4><p>アキノキリンソウ・サラシナショウマ・ガマズミの実</p></div><small>標高約1,000mの森は、ひと足早く秋へ。</small></article>
-          <article class="autumn"><span>10</span><div><h4>紅葉の森</h4><p>ヒメシャラの紅葉・リンドウ</p></div><small>秋晴れの下で木々が色づき、キノコの季節を迎えます。</small></article>
-          <article class="autumn"><span>11</span><div><h4>晩秋</h4><p>紅葉・木の実・落葉</p></div><small>花の季節を終え、森が静かな冬支度を始めます。</small></article>
-          <article class="winter"><span>12</span><div><h4>冬の入口</h4><p>冬芽・雪景色</p></div><small>落葉した木々の輪郭と、澄んだ山の空気を楽しむ季節です。</small></article>
+        <div class="home-intro__shade" aria-hidden="true"></div>
+
+        <div class="home-intro__copy home-intro__copy--title" data-intro-copy="title">
+          <p class="eyebrow">SHIKOKU ALPINE BOTANICAL GARDEN</p>
+          <h2 data-ja="岳人の森" data-en="Gakujin no Mori">岳人の森</h2>
+          <p class="home-intro__lead" data-ja="山の花と、静かな時間。" data-en="Mountain flowers and quiet time.">山の花と、静かな時間。</p>
         </div>
-        <div class="season-key" aria-label="季節区分"><span class="spring">SPRING 3—5</span><span class="summer">SUMMER 6—8</span><span class="autumn">AUTUMN 9—11</span><span class="winter">WINTER 12—2</span></div>
+
+        <div class="home-intro__copy home-intro__copy--about" data-intro-copy="about">
+          <div class="home-intro__about-heading">
+            <p class="eyebrow">ABOUT GAKUJIN NO MORI</p>
+            <h2 data-ja="岳人の森とは" data-en="About Gakujin no Mori">岳人の森とは</h2>
+            <span aria-hidden="true"></span>
+          </div>
+          <div class="home-intro__description">
+            <p data-ja="緑深い神山町のさらに人里離れた土須峠（どすとうげ）近く、標高約1000mの山岳に、四国山岳植物園「岳人の森」（がくじんのもり）はあります。" data-en="Gakujin no Mori lies deep in Kamiyama near Dosu Pass, at an elevation of about 1,000 meters.">緑深い神山町のさらに人里離れた土須峠（どすとうげ）近く、標高約1000mの山岳に、四国山岳植物園「岳人の森」（がくじんのもり）はあります。</p>
+            <p data-ja="植物園では絶滅危惧種や、多くの希少種を保護育成しており、失われゆく種の保存に取り組んでいます。" data-en="The garden protects and cultivates endangered and rare plants while working to preserve species that are disappearing.">植物園では絶滅危惧種や、多くの希少種を保護育成しており、失われゆく種の保存に取り組んでいます。</p>
+            <p data-ja="1000株余のシャクナゲ、日本一のヒメシャガの群生、唯一現存する四国のレンゲショウマの原種など、四季を通じて色とりどりの草木を楽しめます。植物園から砥石権現への登山もお楽しみいただけます。" data-en="More than 1,000 rhododendrons, Japan's largest colony of Himeshaga, and the only surviving native Shikoku Anemonopsis can be enjoyed through the seasons. A trail also leads to Toishigongen.">1000株余のシャクナゲ、日本一のヒメシャガの群生、唯一現存する四国のレンゲショウマの原種など、四季を通じて色とりどりの草木を楽しめます。植物園から砥石権現への登山もお楽しみいただけます。</p>
+            <p data-ja="植物園内には宿泊棟やオートキャンプ場も備えています。のんびりと、ゆっくりと山の時間や空気、緑を楽しんでください。" data-en="The garden also has lodges and an auto campground. Take your time and enjoy the mountain air, greenery, and unhurried pace.">植物園内には宿泊棟やオートキャンプ場も備えています。のんびりと、ゆっくりと山の時間や空気、緑を楽しんでください。</p>
+          </div>
+        </div>
+
+        <div class="home-intro__copy home-intro__copy--owner" data-intro-copy="owner">
+          <figure class="home-intro__portrait">
+            <div role="img" aria-label="店主 山田勲 写真掲載予定"></div>
+            <figcaption><span>OWNER</span><strong>店主　山田 勲</strong></figcaption>
+          </figure>
+          <div class="home-intro__owner-title">
+            <p class="eyebrow">MESSAGE FROM ISAO YAMADA</p>
+            <h2 data-ja="店主<br>山田 勲より" data-en="A message from<br>Isao Yamada">店主<br>山田 勲より</h2>
+          </div>
+          <div class="home-intro__owner-message">
+            <p data-ja="「シャクナゲの里（現：四国山岳植物園）・岳人の森」の造成を始めたのは、私が23歳（1972年）の時でした。林業全盛の時代。スギやヒノキなどの植林が進み、自生の木々が失われるほどに、希少で貴重な高山植物たちも駆逐されていく現状がありました。" data-en="I began creating Gakujin no Mori in 1972, when I was twenty-three. As forestry expanded and native trees disappeared, rare alpine plants were also being driven from the mountains.">「シャクナゲの里（現：四国山岳植物園）・岳人の森」の造成を始めたのは、私が23歳（1972年）の時でした。林業全盛の時代。スギやヒノキなどの植林が進み、自生の木々が失われるほどに、希少で貴重な高山植物たちも駆逐されていく現状がありました。</p>
+            <p data-ja="「このままでは、そう遠くない未来に、山の風景は一変し、産業の変化とともに、地域は廃れていくに違いない」と確信した私は、一念発起。ふるさとの自然を回復させ守っていこうと決意したのです。" data-en="Convinced that the mountain landscape and the community would otherwise be transformed, I resolved to restore and protect the nature of my home.">「このままでは、そう遠くない未来に、山の風景は一変し、産業の変化とともに、地域は廃れていくに違いない」と確信した私は、一念発起。ふるさとの自然を回復させ守っていこうと決意したのです。</p>
+            <p data-ja="独力で始め、家族の力を得、多くの皆さんの協力をいただいて、今では四国を代表する山岳植物園に育ってくれたと自負しています。どうぞ足を運んでください。そして、自然が分けてくれる「心地よさ」を体験し、次代へ伝えていただければと願います。" data-en="What began as one person's work grew through family and community support into a leading alpine botanical garden in Shikoku. Please visit, experience the comfort nature shares with us, and carry it into the next generation.">独力で始め、家族の力を得、多くの皆さんの協力をいただいて、今では四国を代表する山岳植物園に育ってくれたと自負しています。どうぞ足を運んでください。そして、自然が分けてくれる「心地よさ」を体験し、次代へ伝えていただければと願います。</p>
+            <a href="https://jibunshisite.com/isaoyamada/" target="_blank" rel="noopener">山田 勲 自分史 <span>↗</span></a>
+          </div>
+        </div>
+
+        <p class="home-intro__scroll">SCROLL <span></span></p>
       </div>
-      <div class="flower-rail" data-drag-scroll>
-        <article><img src="assets/flower-march.jpg" alt="水辺に咲くミズバショウ" loading="lazy"><div><span>MAR — APR</span><h3>春の目覚め</h3><p>セリバオウレン、ミズバショウ、スミレ</p></div></article>
-        <article><img src="assets/flower-may.jpg" alt="森に咲くシコクカッコソウ" loading="lazy"><div><span>MAY</span><h3>花の盛り</h3><p>シャクナゲ、ヒメシャガ、クリンソウ</p></div></article>
-        <article><img src="assets/flower-june.jpg" alt="白く咲くナツツバキ" loading="lazy"><div><span>JUN</span><h3>緑深まる</h3><p>ナツツバキ、ヤマシャクヤク、ヤマボウシ</p></div></article>
-        <article><img src="assets/flower-july.jpg" alt="雨露をまとったレンゲショウマ" loading="lazy"><div><span>JUL — AUG</span><h3>深山の夏</h3><p>レンゲショウマ、ユウスゲ、キレンゲショウマ</p></div></article>
-      </div>
-      <p class="swipe-hint">DRAG TO EXPLORE <span>→</span></p>
     </section>
 
-    <section class="stay dark-section" id="stay">
-      <div class="section-number">03</div>
-      <div class="section-title light-title reveal"><p class="eyebrow">STAY IN THE FOREST</p><h2>夜の森に、泊まる。</h2><p>花や緑を眺め、炭火を囲み、満天の星空の下で眠る。静かな山の時間をご用意しています。</p></div>
-      <div class="stay-feature reveal"><img src="assets/lodge.jpg" alt="山荘しゃくなげ小屋の客室" loading="lazy"><div><span>LODGE</span><h3>山荘しゃくなげ小屋</h3><p>窓を開ければ花と緑が目の前に。清潔な布団と共同貸切の浴室を備えた、森の中の山荘です。</p><dl><div><dt>素泊まり</dt><dd>大人 ¥4,800〜</dd></div><div><dt>1泊2食</dt><dd>大人 ¥8,210〜</dd></div></dl></div></div>
-      <div class="stay-pair">
-        <article class="reveal"><img src="assets/irori.jpg" alt="囲炉裏を備えた小屋" loading="lazy"><span>PRIVATE HUT</span><h3>囲炉裏小屋</h3><p>炭火を囲んで食事と団らんを。一棟貸し、素泊まりでご利用いただけます。</p><strong>平日 4名まで ¥8,000〜</strong></article>
-        <article class="reveal"><img src="assets/camp.jpg" alt="山々を望むオートキャンプ場" loading="lazy"><span>AUTO CAMP</span><h3>オートキャンプ</h3><p>車をそのまま乗り入れ、好きな場所にテントを。直火・ペット同伴も可能です。</p><strong>大人 1泊 ¥1,500</strong></article>
+    <section class="home-notice" id="news">
+      <div class="home-notice__head reveal">
+        <p class="eyebrow">NEWS &amp; INFORMATION</p>
+        <h2 data-ja="お知らせ" data-en="News">お知らせ</h2>
+        <p data-ja="営業日や開花状況など、ご来園前にご確認いただきたい情報です。" data-en="Opening days, bloom updates, and information to check before your visit.">営業日や開花状況など、ご来園前にご確認いただきたい情報です。</p>
       </div>
-      <p class="note">※ 掲載料金は元サイトの案内に基づきます。最新の空室・料金・食事内容はお電話でご確認ください。</p>
-    </section>
 
-    <section class="food section" id="food">
-      <div class="section-number">04</div>
-      <div class="food-photo reveal"><img src="assets/food.jpg" alt="観月茶屋の地元素材を使った川魚料理" loading="lazy"><span>SEASONAL JAPANESE CUISINE</span></div>
-      <div class="food-copy reveal"><p class="eyebrow dark">KANG YUE TEA HOUSE</p><h2>観月茶屋</h2><p class="large-copy">土地の旬を、山の景色と。</p><p>近くの山で採れる山菜やキノコ、地域で育った野菜や果物、川魚や猪、鹿。山の滋味と季節の風味を生かし、創作和食に仕立てます。</p><div class="hours"><span>OPEN</span><strong>10:00 — 17:00</strong><small>不定休 / 12月〜3月末頃 冬季休業</small></div><ul><li><span>田舎そば</span><b>¥700</b></li><li><span>神山すだち鶏天</span><b>¥650</b></li><li><span>わらび餅</span><b>¥400</b></li><li><span>懐石コース（6名様〜）</span><b>¥4,400〜</b></li></ul></div>
-    </section>
+      <a class="home-notice__important reveal" href="tel:0886771147">
+        <span data-ja="重要なお知らせ" data-en="Important notice">重要なお知らせ</span>
+        <p data-ja="買い出しや天候により、営業時間の変更や休業をする場合があります。" data-en="Opening hours may change or the facility may close due to weather or supply runs.">買い出しや天候により、営業時間の変更や休業をする場合があります。</p>
+        <b aria-hidden="true">↗</b>
+      </a>
 
-    <section class="access dark-section" id="access">
-      <div class="section-number">05</div>
-      <div class="section-title light-title reveal"><p class="eyebrow">ACCESS</p><h2>山の奥へ。</h2></div>
-      <div class="access-grid">
-        <a class="map-card reveal" href="https://maps.google.com/?q=四国山岳植物園+岳人の森" target="_blank" rel="noopener"><img src="assets/map.jpg" alt="岳人の森 散策マップ" loading="lazy"><span>GOOGLE MAPで開く ↗</span></a>
-        <div class="access-info reveal"><p class="address">〒771-3422<br>徳島県名西郡神山町上分中津 土須峠</p><a class="phone" href="tel:0886771147"><small>TEL & FAX</small>088-677-1147</a><div class="route"><span>BY CAR</span><p>徳島市方面から国道438号を西へ。上分川又の分岐で国道193号へ入り、上り坂を約30分。</p></div><div class="warning"><strong>!</strong><p>国道193号は道幅が狭く、対向できない場所があります。十分に注意してお越しください。</p></div></div>
+      <div class="home-notice__grid">
+        <article class="home-notice__card home-notice__card--anniversary reveal">
+          <div class="home-notice__logo"><img src="assets/gakujin-logo.svg" alt="岳人の森 50周年ロゴ"></div>
+          <div><time datetime="2026">50TH ANNIVERSARY</time><h3 data-ja="岳人の森は開業50周年を迎えました" data-en="Gakujin no Mori celebrates its 50th anniversary">岳人の森は開業50周年を迎えました</h3><a href="#about" data-ja="岳人の森について" data-en="About the forest">岳人の森について</a></div>
+        </article>
+        <article class="home-notice__card reveal">
+          <img src="assets/selected/camp-snow.jpg" alt="雪に包まれた岳人の森" loading="lazy">
+          <div><time datetime="2026-08-26">OPENING CALENDAR</time><h3 data-ja="営業日は月ごとにご確認ください" data-en="Please check our opening calendar each month">営業日は月ごとにご確認ください</h3><p data-ja="オートキャンプは事前予約にて、定休日でも利用できる場合があります。" data-en="Auto camping may be available by advance reservation even on regular closing days.">オートキャンプは事前予約にて、定休日でも利用できる場合があります。</p><a href="tel:0886771147" data-ja="営業日を問い合わせる" data-en="Ask about opening days">営業日を問い合わせる</a></div>
+        </article>
+        <article class="home-notice__card reveal">
+          <img src="assets/selected/camp-renge.jpg" alt="森に咲くレンゲショウマ" loading="lazy">
+          <div><time datetime="2026-08-26">BLOOM UPDATE / SNS</time><h3 data-ja="開花状況や最新情報はSNSにて" data-en="Bloom updates and the latest news are on social media">開花状況や最新情報はSNSにて</h3><div class="home-notice__social"><a href="https://www.instagram.com/gakujin.no.mori" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.facebook.com/gakujin.no.mori/" target="_blank" rel="noopener">Facebook ↗</a><a href="https://x.com/gakujin_no_mori" target="_blank" rel="noopener">X ↗</a></div></div>
+        </article>
       </div>
     </section>
 
-    <section class="closing">
-      <img src="assets/hero-azalea.jpg" alt="森に咲く赤いツツジ" loading="lazy">
-      <div><p>LET THE FOREST<br>SHARE ITS COMFORT.</p><h2>森の心地よさを、<br>分けてもらいに。</h2><a href="tel:0886771147">来園・宿泊について電話する <span>↗</span></a></div>
+    <section class="home-feature home-feature--garden" id="garden">
+      <div class="home-feature__image"><img src="assets/selected/camp-renge.jpg" alt="岳人の森に咲くレンゲショウマ" loading="lazy"></div>
+      <div class="home-feature__body reveal">
+        <p class="eyebrow dark">BOTANICAL GARDEN</p>
+        <h2 data-ja="植物園" data-en="Botanical Garden">植物園</h2>
+        <p data-ja="＜営業期間＞4月～11月末日（12月～3月末まで冬季休業）。＜入園時間＞8：00～17：00（16：30最終受付）。入口の食事処「観月茶屋」にて入園の受付をしてください。" data-en="Open from April through the end of November and closed in winter from December through March. Admission is 8:00–17:00, with last entry at 16:30. Please check in at Kangetsu Chaya.">＜営業期間＞4月～11月末日（12月～3月末まで冬季休業）。＜入園時間＞8：00～17：00（16：30最終受付）。入口の食事処「観月茶屋」にて入園の受付をしてください。</p>
+        <a class="raicho-link" href="garden.html" data-ja="植物園について" data-en="Garden details">植物園について</a>
+      </div>
+    </section>
+
+    <section class="home-feature home-feature--camp" id="camp">
+      <div class="home-feature__image"><img src="assets/selected/camp-fireflies.jpg" alt="森の中のテントとヒメボタル" loading="lazy"></div>
+      <div class="home-feature__body reveal">
+        <p class="eyebrow dark">AUTO CAMP</p>
+        <h2 data-ja="オートキャンプ" data-en="Auto Camping">オートキャンプ</h2>
+        <p data-ja="植物園に併設された、徳島県で最も歴史あるオートキャンプ場です。四季折々の植物に囲まれ、山岳を望みながらのキャンプをお楽しみください。" data-en="One of Tokushima's longest-running auto campgrounds, set beside the botanical garden. Camp among seasonal plants with views across the mountains.">植物園に併設された、徳島県で最も歴史あるオートキャンプ場です。四季折々の植物に囲まれ、山岳を望みながらのキャンプをお楽しみください。</p>
+        <a class="raicho-link" href="camp.html" data-ja="オートキャンプについて" data-en="Auto camping details">オートキャンプについて</a>
+      </div>
+    </section>
+
+    <section class="home-feature home-feature--lodge" id="lodge">
+      <div class="home-feature__image"><img src="assets/selected/building-lodge-hall.jpg" alt="山荘シャクナゲ小屋の木の廊下" loading="lazy"></div>
+      <div class="home-feature__body reveal">
+        <p class="eyebrow dark">SANSOU SHAKUNAGE LODGE</p>
+        <h2 data-ja="宿泊棟<br>（山荘シャクナゲ小屋）" data-en="Shakunage Lodge">宿泊棟<br>（山荘シャクナゲ小屋）</h2>
+        <p data-ja="植物園に併設された、宿泊施設です。窓を開ければ、花や緑が目の前に広がります。ご家族やお友達と、緑の中でくつろぎ、山の空気を吸って眠る贅沢をぜひ一度、ご体験ください。" data-en="A lodge beside the botanical garden. Open the window to flowers and greenery, relax with family and friends, and experience the luxury of sleeping in the mountain air.">植物園に併設された、宿泊施設です。窓を開ければ、花や緑が目の前に広がります。ご家族やお友達と、緑の中でくつろぎ、山の空気を吸って眠る贅沢をぜひ一度、ご体験ください。</p>
+        <a class="raicho-link" href="lodge.html" data-ja="山荘シャクナゲ小屋について" data-en="Shakunage Lodge details">山荘シャクナゲ小屋について</a>
+      </div>
+    </section>
+
+    <section class="home-feature home-feature--irori" id="irori">
+      <div class="home-feature__image"><img src="assets/selected/building-irori-interior.jpg" alt="囲炉裏小屋の室内" loading="lazy"></div>
+      <div class="home-feature__body reveal">
+        <p class="eyebrow dark">PRIVATE IRORI HUT</p>
+        <h2 data-ja="宿泊棟<br>（囲炉裏小屋）" data-en="Irori Hut">宿泊棟<br>（囲炉裏小屋）</h2>
+        <p data-ja="一棟貸しの宿泊棟です。部屋の中央に大きな囲炉裏（いろり）を備えています。炭火を囲んでゆっくりと食事や団らんをお楽しみください。" data-en="A private rental hut with a large sunken hearth at its center. Gather around the charcoal fire for an unhurried meal and conversation.">一棟貸しの宿泊棟です。部屋の中央に大きな囲炉裏（いろり）を備えています。炭火を囲んでゆっくりと食事や団らんをお楽しみください。</p>
+        <a class="raicho-link" href="irori.html" data-ja="囲炉裏小屋について" data-en="Irori Hut details">囲炉裏小屋について</a>
+      </div>
+    </section>
+
+    <section class="home-feature home-feature--food" id="food">
+      <div class="home-feature__image"><img src="assets/selected/food-sansai-soba.jpg" alt="観月茶屋の山菜蕎麦" loading="lazy"></div>
+      <div class="home-feature__body reveal">
+        <p class="eyebrow dark">KANGETSU CHAYA</p>
+        <h2 data-ja="観月茶屋" data-en="Kangetsu Chaya">観月茶屋</h2>
+        <p data-ja="四国山岳植物園 岳人の森のレストハウス・創作料理の『観月茶屋』。地元素材を生かした創作日本料理を提供しています。" data-en="Kangetsu Chaya is the rest house and restaurant of Gakujin no Mori, serving creative Japanese cuisine made with local ingredients.">四国山岳植物園 岳人の森のレストハウス・創作料理の『観月茶屋』。地元素材を生かした創作日本料理を提供しています。</p>
+        <a class="raicho-link" href="food.html" data-ja="観月茶屋について" data-en="Kangetsu Chaya details">観月茶屋について</a>
+      </div>
+    </section>
+
+    <section class="home-faq" id="faq">
+      <div class="home-faq__head">
+        <p class="eyebrow">FREQUENTLY ASKED QUESTIONS</p>
+        <h2 data-ja="よくある質問" data-en="Frequently Asked Questions">よくある質問</h2>
+      </div>
+      <div class="home-faq__list">
+        <details class="reveal"><summary><span>Q</span><b data-ja="いつの時期がおススメですか？" data-en="When is the best season to visit?">いつの時期がおススメですか？</b><i></i></summary><div><span>A</span><p data-ja="春4月中旬～5月中旬の時期が一番華やかな時期にはなりますが、初夏にはベニバナヤマシャクヤク、夏にはレンゲショウマ、秋にはベニバナヤマシャクヤクの弾けた実など、その時期にしか見ることのできない希少な植物がございます。是非それぞれの季節のお花をお楽しみください。" data-en="Mid-April to mid-May is the most colorful season. Early summer, summer, and autumn also bring rare plants, flowers, and seeds that can only be seen at those times.">春4月中旬～5月中旬の時期が一番華やかな時期にはなりますが、初夏にはベニバナヤマシャクヤク、夏にはレンゲショウマ、秋にはベニバナヤマシャクヤクの弾けた実など、その時期にしか見ることのできない希少な植物がございます。是非それぞれの季節のお花をお楽しみください。</p></div></details>
+        <details class="reveal"><summary><span>Q</span><b data-ja="ペットも植物園に入れますか？" data-en="Can pets enter the botanical garden?">ペットも植物園に入れますか？</b><i></i></summary><div><span>A</span><p data-ja="ペット同伴可能です。必ずリードに繋ぎ、排泄物はお持ち帰りください。" data-en="Pets are welcome. Please keep them on a lead and take all waste home.">ペット同伴可能です。必ずリードに繋ぎ、排泄物はお持ち帰りください。</p></div></details>
+        <details class="reveal"><summary><span>Q</span><b data-ja="歩かなくても花は見ることができますか？" data-en="Can I see flowers without walking?">歩かなくても花は見ることができますか？</b><i></i></summary><div><span>A</span><p data-ja="歩いて散策が必要になります。山を開拓して造り上げた植物園のため、バリアフリー対応しておりません。ご了承ください。ただし、杖をついてゆっくり散策いただける場所も多いので、不安なことがございましたらお気軽にご相談ください。" data-en="The garden requires walking and is not barrier-free because it was created by opening up the mountainside. Many areas can still be explored slowly with a walking stick, so please contact us if you have concerns.">歩いて散策が必要になります。山を開拓して造り上げた植物園のため、バリアフリー対応しておりません。ご了承ください。ただし、杖をついてゆっくり散策いただける場所も多いので、不安なことがございましたらお気軽にご相談ください。</p></div></details>
+        <details class="reveal"><summary><span>Q</span><b data-ja="オートキャンプの予約は必要ですか？" data-en="Is a reservation required for auto camping?">オートキャンプの予約は必要ですか？</b><i></i></summary><div><span>A</span><p data-ja="完全予約制です。必ずご予約をお願いします。電話予約 088-677-1147（朝8時～20時まで）。オンライン予約「なっぷ」は2日前10時までです。" data-en="Reservations are required. Call 088-677-1147 between 8:00 and 20:00, or use the NAP online booking service by 10:00 two days before your stay.">完全予約制です。必ずご予約をお願いします。電話予約 088-677-1147（朝8時～20時まで）。オンライン予約「なっぷ」は2日前10時までです。</p></div></details>
+        <details class="reveal"><summary><span>Q</span><b data-ja="薪は販売していますか？" data-en="Do you sell firewood?">薪は販売していますか？</b><i></i></summary><div><span>A</span><p data-ja="薪の販売あります。収穫用コンテナ1杯分750円・ハーフサイズ500円。岳人の森の間伐材を使用した、広葉樹・針葉樹混在の薪です。" data-en="Firewood is available: ¥750 for a full harvest container or ¥500 for a half size. It is a mix of hardwood and softwood from forest-thinning at Gakujin no Mori.">薪の販売あります。収穫用コンテナ1杯分750円・ハーフサイズ500円。岳人の森の間伐材を使用した、広葉樹・針葉樹混在の薪です。</p></div></details>
+        <details class="reveal"><summary><span>Q</span><b data-ja="レンタル用品はありますか？" data-en="Is rental equipment available?">レンタル用品はありますか？</b><i></i></summary><div><span>A</span><p data-ja="レンタル用品はありません。全て必要な道具はお持ち込みをお願いします。" data-en="Rental equipment is not available. Please bring everything you need.">レンタル用品はありません。全て必要な道具はお持ち込みをお願いします。</p></div></details>
+        <details class="reveal"><summary><span>Q</span><b data-ja="宿泊棟もペット同伴可能ですか？" data-en="Are pets allowed in the lodge buildings?">宿泊棟もペット同伴可能ですか？</b><i></i></summary><div><span>A</span><p data-ja="宿泊棟はいかなるペットも同伴はできません。ペット同伴の方はオートキャンプをご利用ください。" data-en="No pets are permitted in the lodge buildings. Guests with pets should use the auto campground.">宿泊棟はいかなるペットも同伴はできません。ペット同伴の方はオートキャンプをご利用ください。</p></div></details>
+        <details class="reveal"><summary><span>Q</span><b data-ja="バスなどの公共交通機関はありますか？" data-en="Is public transportation available?">バスなどの公共交通機関はありますか？</b><i></i></summary><div><span>A</span><p data-ja="公共交通機関はないため、自家用車、もしくはタクシーでのご来店をお願いします。" data-en="There is no public transportation. Please visit by private car or taxi.">公共交通機関はないため、自家用車、もしくはタクシーでのご来店をお願いします。</p></div></details>
+        <details class="reveal"><summary><span>Q</span><b data-ja="食事の予約はできますか？" data-en="Can meals be reserved?">食事の予約はできますか？</b><i></i></summary><div><span>A</span><p data-ja="通常メニューでのお食事はご予約を承っておりません。お越しになられた方から順番にご案内いたします。団体様（10名程度以上）のお食事は事前にご相談ください。懐石料理は完全予約制です（5日前までに）。" data-en="We do not accept reservations for the regular menu and seat guests in arrival order. Please consult us in advance for group meals of around ten or more. Kaiseki is by reservation only, at least five days ahead.">通常メニューでのお食事はご予約を承っておりません。お越しになられた方から順番にご案内いたします。団体様（10名程度以上）のお食事は事前にご相談ください。懐石料理は完全予約制です（5日前までに）。</p></div></details>
+      </div>
+    </section>
+
+    <section class="contact-cta" id="contact">
+      <div>
+        <p class="eyebrow">CONTACT</p>
+        <h2 data-ja="ご来園・宿泊・団体利用について" data-en="Visits, Stays, and Group Use">ご来園・宿泊・団体利用について</h2>
+        <p data-ja="営業日、空室、食事付き宿泊、団体プランなどはお電話でお問い合わせください。" data-en="Please call us about opening days, availability, stays with meals, and group plans.">営業日、空室、食事付き宿泊、団体プランなどはお電話でお問い合わせください。</p>
+      </div>
+      <a href="tel:0886771147"><small>TEL & FAX</small>088-677-1147</a>
     </section>
   </main>
 
   <footer><a class="footer-brand" href="#top"><span>四国山岳植物園</span>岳人の森</a><div><p>徳島県名西郡神山町上分中津 土須峠</p><p>© GAKUJIN NO MORI</p></div><a class="to-top" href="#top" aria-label="ページ上部へ">↑</a></footer>
   <a class="mobile-call" href="tel:0886771147"><span>電話で問い合わせる</span><b>↗</b></a>
-  <script src="script.js"></script>
+  <script src="script.js?v=20260827-8"></script>
 </body>
 </html>
